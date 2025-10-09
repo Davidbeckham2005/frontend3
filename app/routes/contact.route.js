@@ -4,14 +4,14 @@ const router = express.Router();
 router.route("/")
     .get(contacts.findAll)
     .post(contacts.create)
-    .delete(contacts.delete);
+    .delete(contacts.deleteAll);
 
 router.route("/farorite")
     .get(contacts.findAllFavorite);
 
 
 router.route("/:id")
-    .get(contacts.finOne)
+    .get(contacts.FindOne)
     .put(contacts.update)
     .delete(contacts.delete);
 
